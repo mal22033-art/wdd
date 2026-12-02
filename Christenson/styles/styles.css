@@ -22,6 +22,7 @@ body {
   --accentcolor2: #CAF0F8;
   background-color: var(--accentcolor2);
   box-sizing: border-box;
+  cursor: url('../images/fishcursor.png'), auto;
 }
 
 h1, h2, h3, h4, h5, h6 {
