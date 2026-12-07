@@ -457,3 +457,13 @@ footer {
     max-width: 1100px;
     border-radius: 10px;
 }
+
+#leadreport a {
+    text-decoration: none;
+    color: var(--ptextcolor);
+}
+
+#leadreport a:hover {
+    text-decoration: underline;
+    color: var(--ptextcolor);
+}
