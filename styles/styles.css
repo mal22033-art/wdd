@@ -440,7 +440,7 @@ footer {
 
 #clientreport a {
     text-decoration: none;
-    color: var(--ptextcolor);
+    color: var(--headingcolor);
 }
 
 #clientreport a:hover {
@@ -460,10 +460,20 @@ footer {
 
 #leadreport a {
     text-decoration: none;
-    color: var(--ptextcolor);
+    color: var(--headingcolor);
 }
 
 #leadreport a:hover {
     text-decoration: underline;
     color: var(--ptextcolor);
+}
+
+#generalreflect {
+    background-color: var(--contentcolor);
+    width: 100%;
+    margin: 30px;
+    align-items: center;
+    padding: 15px;
+    max-width: 1100px;
+    border-radius: 10px;
 }
